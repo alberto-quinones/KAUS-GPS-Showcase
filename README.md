@@ -43,7 +43,7 @@ In development, version 1.5.0 (December 2026). Cell tower positioning has only b
 
 ## About this project
 
-The idea started as [a hand-drawn sketch](img/sketch.jpg). I defined the requirements and design, directed the development version by version, and ran the field tests. The code was written with AI assistance (Claude).
+The idea started as [a hand-drawn sketch](img/sketch.jpg). I defined the requirements and design, directed the development version by version, and ran the field tests.
 
 This repository is a showcase. The source code is private. For a demo or collaboration, contact me through [my website](https://alberto-quinones.github.io).
 
